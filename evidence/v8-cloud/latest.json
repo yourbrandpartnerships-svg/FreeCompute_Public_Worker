@@ -1,5 +1,5 @@
 {
-  "artifact_hash": "3963463b68d8d00f1c18e176b329fce8bbee37f5c4ed058f47cff6d215cc053d",
+  "artifact_hash": "526395d1cb8ab11f125df231b875ca2a4928edf79168809649602e7c55b56616",
   "authoritative_merge_gate": false,
   "candidate_binding": "SHA_INDEPENDENT_SYNTHETIC_FAMILY",
   "candidate_sha": null,
@@ -11,10 +11,10 @@
   },
   "cpu_count": 4,
   "credential_boundary": "NO_PROVIDER_CREDENTIALS",
-  "expires_at": "2026-12-18T02:02:55.000408+00:00",
-  "generated_at": "2026-12-17T23:02:55.000408+00:00",
+  "expires_at": "2026-12-18T05:11:58.408430+00:00",
+  "generated_at": "2026-12-18T02:11:58.408430+00:00",
   "github_hosted_cpu": {
-    "elapsed_seconds": 0.0893455610000018,
+    "elapsed_seconds": 0.11427485300000129,
     "families": [
       {
         "checkpoint": "V8-CP3",
@@ -101,10 +101,10 @@
     "note": "This public worker never authenticates to a provider. GPU/provider support evidence must be produced by FreeCompute and ingested through a separate bounded support-evidence path.",
     "provider_credentials_present": false
   },
-  "public_worker_sha": "fa99f5149052067990903ecd908aac0dd49b090b",
+  "public_worker_sha": "d769ebd3eac9738b58cd95b50bac3a2f5e5d29e1",
   "quota_after": null,
   "quota_before": null,
-  "run_id": "50179090603",
+  "run_id": "50207391527",
   "runtime_type": "GITHUB_HOSTED_PUBLIC_CPU",
   "scenario_count": 200000,
   "schema_version": 2,
