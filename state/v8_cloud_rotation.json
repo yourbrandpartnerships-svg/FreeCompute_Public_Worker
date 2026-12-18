@@ -1,7 +1,7 @@
 {
-  "last_artifact_hash": "526395d1cb8ab11f125df231b875ca2a4928edf79168809649602e7c55b56616",
-  "last_run_id": "50207391527",
+  "last_artifact_hash": "6d6fbbbcec0676652ae98d7f8f5b22bbe150b67667999a0c89bb59cfe032902e",
+  "last_run_id": "50259431886",
   "last_status": "PASS_CPU_ONLY",
   "mode": "PUBLIC_SYNTHETIC_CPU_ONLY",
-  "updated_at": "2026-12-18T02:11:58.408430+00:00"
+  "updated_at": "2026-12-18T08:44:03.478535+00:00"
 }
